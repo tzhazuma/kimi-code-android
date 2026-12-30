@@ -1,0 +1,17 @@
+# Build outputs and binary runtime bundles (fetched by scripts/prepare-bundles.sh)
+*.apk
+*.idsig
+out/
+build/
+.gradle/
+local.properties
+android-app/app/src/main/assets/*
+!android-app/app/src/main/assets/.gitkeep
+android-app/app/src/main/jniLibs/
+# Secrets and local user config — must NEVER be committed
+config.toml
+credentials/
+oauth/
+*.keystore
+*.jks
+.DS_Store

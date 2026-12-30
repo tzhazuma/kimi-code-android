@@ -1,0 +1,15 @@
+# Example configuration only — NEVER put real API keys or tokens in this file.
+default_model = "kimi-code/k3.2-flash"
+
+[providers."managed:kimi-code"]
+type = "kimi"
+api_key = "REPLACE_WITH_YOUR_API_KEY_OR_USE_OAUTH"
+base_url = "https://api.kimi.com/coding/v1"
+
+[providers."managed:kimi-code".oauth]
+storage = "file"
+key = "oauth/kimi-code"
+
+[models."kimi-code/k3.2-flash"]
+provider = "managed:kimi-code"
+model = "k3.2-flash"
